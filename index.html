@@ -1,14 +1,252 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>떠나는 이유 — 여행 블로그</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+    <!-- 헤더 -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">✈</span>
+                <div class="logo-text">
+                    <span class="logo-title">떠나는 이유</span>
+                    <span class="logo-sub">여행 · 기록 · 정보</span>
+                </div>
+            </a>
+            <nav class="main-nav" id="main-nav">
+                <a href="#" class="nav-link active" data-category="all">전체</a>
+                <a href="#" class="nav-link" data-category="diary">여행기</a>
+                <a href="#" class="nav-link" data-category="info">여행 정보</a>
+                <a href="#" class="nav-link" data-category="domestic">국내</a>
+                <a href="#" class="nav-link" data-category="overseas">해외</a>
+            </nav>
+            <button class="menu-btn" id="menu-btn" aria-label="메뉴 열기">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Featured Story</p>
+            <h1 class="hero-title">삿포로의 겨울,<br>눈 속에서 길을 잃다</h1>
+            <p class="hero-desc">영하 15도의 혹한 속에서도 온기를 품은 도시, 삿포로. 유키 마츠리의 설조(雪彫)처럼 서툴지만 아름다운 여행 이야기.</p>
+            <div class="hero-meta">
+                <span class="tag tag--light">해외</span>
+                <span class="tag tag--light">일본</span>
+                <span>2026.01.15</span>
+            </div>
+            <a href="#" class="btn-read">읽어보기 →</a>
+        </div>
+    </section>
+
+    <!-- 메인 콘텐츠 -->
+    <main class="main-layout">
+
+        <!-- 포스트 그리드 -->
+        <section class="posts-section">
+            <div class="section-header">
+                <h2 class="section-title">최근 여행 기록</h2>
+                <div class="filter-tabs" id="filter-tabs">
+                    <button class="filter-btn active" data-category="all">전체</button>
+                    <button class="filter-btn" data-category="diary">여행기</button>
+                    <button class="filter-btn" data-category="info">여행 정보</button>
+                    <button class="filter-btn" data-category="domestic">국내</button>
+                    <button class="filter-btn" data-category="overseas">해외</button>
+                </div>
+            </div>
+
+            <div class="posts-grid" id="posts-grid">
+
+                <article class="post-card" data-category="overseas">
+                    <div class="post-thumb post-thumb--1">
+                        <span class="post-tag">해외</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--blue">일본</span>
+                            <span class="post-date">2026.01.15</span>
+                        </div>
+                        <h3 class="post-title">삿포로의 겨울, 눈 속에서 길을 잃다</h3>
+                        <p class="post-excerpt">영하 15도의 혹한 속 유키 마츠리 축제, 수프 카레 한 그릇이 녹여준 여행의 피로.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+                <article class="post-card" data-category="info">
+                    <div class="post-thumb post-thumb--2">
+                        <span class="post-tag">여행 정보</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--orange">팁</span>
+                            <span class="post-date">2026.01.08</span>
+                        </div>
+                        <h3 class="post-title">항공권 최저가 잡는 5가지 전략</h3>
+                        <p class="post-excerpt">언제 검색하고, 어떤 사이트를 써야 할까? 수십 번의 여행에서 터득한 나만의 항공권 노하우 총정리.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+                <article class="post-card" data-category="domestic">
+                    <div class="post-thumb post-thumb--3">
+                        <span class="post-tag">국내</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--green">제주</span>
+                            <span class="post-date">2025.12.22</span>
+                        </div>
+                        <h3 class="post-title">겨울 제주, 관광객 없는 한적한 루트</h3>
+                        <p class="post-excerpt">성수기를 피해 떠난 12월 제주. 사람 없는 해변, 따뜻한 감귤차 한 잔과 함께한 진짜 제주 여행.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+                <article class="post-card" data-category="overseas">
+                    <div class="post-thumb post-thumb--4">
+                        <span class="post-tag">해외</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--blue">포르투갈</span>
+                            <span class="post-date">2025.11.30</span>
+                        </div>
+                        <h3 class="post-title">리스본의 파두, 골목 끝에서 만난 음악</h3>
+                        <p class="post-excerpt">알파마 언덕 위 작은 파두 바에서 들려오던 구슬픈 선율. 포르투갈 여행에서 가장 오래 기억에 남을 밤.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+                <article class="post-card" data-category="info">
+                    <div class="post-thumb post-thumb--5">
+                        <span class="post-tag">여행 정보</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--orange">준비</span>
+                            <span class="post-date">2025.11.10</span>
+                        </div>
+                        <h3 class="post-title">장기 여행자를 위한 짐 싸기 가이드</h3>
+                        <p class="post-excerpt">30L 배낭 하나로 한 달을 버티는 법. 필수 아이템부터 공간 절약 패킹 기술까지 실전 노하우.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+                <article class="post-card" data-category="domestic">
+                    <div class="post-thumb post-thumb--6">
+                        <span class="post-tag">국내</span>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-meta">
+                            <span class="tag tag--green">경주</span>
+                            <span class="post-date">2025.10.18</span>
+                        </div>
+                        <h3 class="post-title">자전거로 달리는 경주 역사 탐방</h3>
+                        <p class="post-excerpt">신라의 숨결이 남아있는 첨성대, 대릉원, 불국사. 자전거 한 대로 시간여행 떠나는 이틀 코스.</p>
+                        <a href="#" class="post-link">더 읽기 →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="load-more-wrap">
+                <button class="btn-outline" id="load-more-btn">포스트 더 보기</button>
+            </div>
+        </section>
+
+        <!-- 사이드바 -->
+        <aside class="sidebar">
+
+            <div class="sidebar-widget">
+                <div class="about-card">
+                    <div class="about-avatar">🧳</div>
+                    <h3 class="about-name">여행자 J</h3>
+                    <p class="about-bio">매년 최소 한 번은 짐을 싸는 직장인 여행자. 좋아하는 건 골목 탐험과 현지 식당. 여행의 설렘을 기록으로 남깁니다.</p>
+                    <div class="about-stats">
+                        <div class="stat"><strong>23</strong><span>여행지</span></div>
+                        <div class="stat"><strong>47</strong><span>포스트</span></div>
+                        <div class="stat"><strong>12</strong><span>국가</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3 class="widget-title">카테고리</h3>
+                <ul class="category-list">
+                    <li><a href="#" data-category="all">전체 <span>47</span></a></li>
+                    <li><a href="#" data-category="diary">여행기 <span>18</span></a></li>
+                    <li><a href="#" data-category="info">여행 정보 <span>12</span></a></li>
+                    <li><a href="#" data-category="domestic">국내 <span>9</span></a></li>
+                    <li><a href="#" data-category="overseas">해외 <span>8</span></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3 class="widget-title">많이 본 글</h3>
+                <ol class="popular-list">
+                    <li><a href="#">항공권 최저가 잡는 5가지 전략</a></li>
+                    <li><a href="#">장기 여행자를 위한 짐 싸기 가이드</a></li>
+                    <li><a href="#">겨울 제주, 관광객 없는 한적한 루트</a></li>
+                    <li><a href="#">리스본의 파두, 골목 끝에서 만난 음악</a></li>
+                    <li><a href="#">삿포로의 겨울, 눈 속에서 길을 잃다</a></li>
+                </ol>
+            </div>
+
+            <div class="sidebar-widget">
+                <h3 class="widget-title">태그</h3>
+                <div class="tag-cloud">
+                    <a href="#" class="tag-cloud-item">일본</a>
+                    <a href="#" class="tag-cloud-item">유럽</a>
+                    <a href="#" class="tag-cloud-item">제주</a>
+                    <a href="#" class="tag-cloud-item">혼행</a>
+                    <a href="#" class="tag-cloud-item">배낭여행</a>
+                    <a href="#" class="tag-cloud-item">국내</a>
+                    <a href="#" class="tag-cloud-item">항공권</a>
+                    <a href="#" class="tag-cloud-item">숙소</a>
+                    <a href="#" class="tag-cloud-item">맛집</a>
+                    <a href="#" class="tag-cloud-item">축제</a>
+                </div>
+            </div>
+
+            <div class="sidebar-widget newsletter-widget">
+                <h3 class="widget-title">새 글 알림 받기</h3>
+                <p>새로운 여행기와 정보 글을 이메일로 받아보세요.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="이메일 주소 입력" required>
+                    <button type="submit">구독</button>
+                </form>
+            </div>
+
+        </aside>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <span>✈ 떠나는 이유</span>
+                <p>여행은 언제나 이유가 된다.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#">소개</a>
+                <a href="#">여행기</a>
+                <a href="#">여행 정보</a>
+                <a href="#">문의</a>
+            </nav>
+            <p class="footer-copy">© 2026 떠나는 이유. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
